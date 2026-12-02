@@ -9,6 +9,7 @@
         <header id="topo" class="topo">
             <img class="logo" src="logo.png" alt="Logo do Portal" />
             <h1>Notícias Ingratas</h1>
+            
             <button class="btn-tema" onclick="trocarTema()" title="Alternar mode DARK">
                 <span id="icone-tema" class="icone-tema">⏾</span>
                 <span class="texto-btn">Tema</span>
@@ -21,8 +22,12 @@
                 <li><a href="#esportes">Esportes</a></li>
                 <li><a href="https://youtube.com">Youtube</a></li>
             </ul>
+            
         </nav>
         <main class="container">
+            <div id="clima-widget" class="clima-widget">
+              <span id="temperatura">--°C</span>
+            </div>
             <section id="destaque" class="noticia-principal">
                 <a href="#materia-principal" class="link-card">
                     <img class="imagem-destaque" src="image-destaque.jpg" />
@@ -76,7 +81,7 @@ Aenean hendrerit mauris sed ipsum sollicitudin, non facilisis ipsum faucibus. Ma
 
     <!-- Formulário que receberá os dados no futuro -->
     <form class="form-comentario" onsubmit="salvarComentario('materia-principal',this)">
-d      <input 
+      <input 
         type="text" 
         class="input-autor" 
         placeholder="Seu nome ou apelido" 
